@@ -1,77 +1,48 @@
 {
   "projects": [
     {
-      "id": "gtchggs6q",
       "name": "Frontend Project",
       "description": "Frontend ProjectFrontend Project",
       "status": "Planning",
-      "color": "blue",
+      "color": "indigo",
       "progress": 0,
-      "createdAt": "2025-10-30T08:43:51.324Z",
-      "updatedAt": "2025-10-30T08:43:51.325Z"
+      "updatedAt": "2025-10-30T12:51:59.154Z",
+      "id": "gtchggs6q"
     }
   ],
   "tasks": [
     {
-      "id": "15e9",
-      "name": "Fgg",
-      "description": "Vbbv",
-      "status": "Todo",
-      "projectId": "gtchggs6q",
-      "priority": "Low",
-      "assignee": "   cxvxscsd",
-      "startDate": "2025-10-30T08:51:23.083Z",
-      "endDate": "2025-11-06T08:51:23.083Z",
-      "createdAt": "2025-10-30T08:51:32.327Z",
-      "updatedAt": "2025-10-30T09:28:22.406Z"
+      "id": "gjsu5kqxe",
+      "name": "code",
+      "description": "code",
+      "startDate": "2025-10-30",
+      "endDate": "2025-11-05",
+      "status": "Done",
+      "assignee": "c",
+      "priority": "Medium",
+      "projectId": "gtchggs6q"
     },
     {
-      "id": "0q4juvoe3",
-      "name": "ff",
-      "description": "ffff",
+      "id": "tbnzynldz",
+      "name": "d",
+      "description": "d",
       "startDate": "2025-10-30",
       "endDate": "2025-11-06",
-      "status": "In Progress",
+      "status": "Done",
+      "assignee": "d",
+      "priority": "Medium",
+      "projectId": "gtchggs6q"
+    },
+    {
+      "id": "6iuv9nndc",
+      "name": "f",
+      "description": "f",
+      "startDate": "2025-10-30",
+      "endDate": "2025-11-01",
+      "status": "Todo",
       "assignee": "f",
       "priority": "Medium",
-      "projectId": "gtchggs6q",
-      "updatedAt": "2025-10-30T09:28:23.642Z"
-    },
-    {
-      "id": "1am4pyi58",
-      "name": "eee",
-      "description": "eee",
-      "startDate": "2025-10-30",
-      "endDate": "2025-11-06",
-      "status": "Todo",
-      "assignee": "ee",
-      "priority": "Medium",
-      "projectId": "gtchggs6q",
-      "updatedAt": "2025-10-30T09:10:51.110Z"
-    },
-    {
-      "id": "rn6yikib9",
-      "name": "e",
-      "description": "e",
-      "startDate": "2025-10-30",
-      "endDate": "2025-11-06",
-      "status": "Todo",
-      "assignee": "e",
-      "priority": "Medium",
-      "projectId": "gtchggs6q",
-      "updatedAt": "2025-10-30T09:28:25.840Z"
-    },
-    {
-      "id": "x9ljn72g1",
-      "name": "e",
-      "description": "e",
-      "startDate": "2025-10-30",
-      "endDate": "2025-11-06",
-      "status": "In Progress",
-      "assignee": "e",
-      "priority": "Medium",
-      "projectId": "gtchggs6q",
-      "updatedAt": "2025-10-30T09:10:36.844Z"
+      "projectId": "gtchggs6q"
     }
   ]
 }
