@@ -1,0 +1,166 @@
+{
+  "projects": [
+    {
+      "id": "1",
+      "name": "Website Redesign",
+      "description": "Complete redesign of company website with modern UI/UX",
+      "status": "In Progress",
+      "progress": 65,
+      "createdAt": "2024-01-15T10:00:00Z",
+      "updatedAt": "2024-02-20T14:30:00Z",
+      "color": "blue"
+    },
+    {
+      "id": "2",
+      "name": "Mobile App Development",
+      "description": "New cross-platform mobile application for iOS and Android",
+      "status": "Planning",
+      "progress": 25,
+      "createdAt": "2024-01-10T14:30:00Z",
+      "updatedAt": "2024-02-18T09:15:00Z",
+      "color": "green"
+    },
+    {
+      "id": "3",
+      "name": "E-commerce Platform",
+      "description": "Build a scalable e-commerce platform with payment integration",
+      "status": "In Progress",
+      "progress": 40,
+      "createdAt": "2024-02-01T08:00:00Z",
+      "updatedAt": "2024-02-22T16:45:00Z",
+      "color": "purple"
+    },
+    {
+      "id": "4",
+      "name": "CRM System",
+      "description": "Customer relationship management system for sales team",
+      "status": "Completed",
+      "progress": 100,
+      "createdAt": "2023-12-01T11:20:00Z",
+      "updatedAt": "2024-01-30T13:10:00Z",
+      "color": "orange"
+    },
+    {
+      "id": "5",
+      "name": "Data Analytics Dashboard",
+      "description": "Real-time analytics dashboard with interactive charts",
+      "status": "Planning",
+      "progress": 15,
+      "createdAt": "2024-02-10T15:45:00Z",
+      "updatedAt": "2024-02-21T10:30:00Z",
+      "color": "indigo"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "1",
+      "projectId": "1",
+      "name": "Design Homepage Layout",
+      "startDate": "2024-02-01",
+      "endDate": "2024-02-07",
+      "status": "Done",
+      "assignee": "Alice Johnson",
+      "priority": "High",
+      "description": "Create modern homepage design with responsive layout"
+    },
+    {
+      "id": "2",
+      "projectId": "1",
+      "name": "Develop Header Component",
+      "startDate": "2024-02-08",
+      "endDate": "2024-02-12",
+      "status": "In Progress",
+      "assignee": "Bob Smith",
+      "priority": "Medium",
+      "description": "Build reusable header component with navigation"
+    },
+    {
+      "id": "3",
+      "projectId": "1",
+      "name": "Implement User Authentication",
+      "startDate": "2024-02-13",
+      "endDate": "2024-02-20",
+      "status": "In Progress",
+      "assignee": "Carol Davis",
+      "priority": "High",
+      "description": "Set up secure user authentication system"
+    },
+    {
+      "id": "4",
+      "projectId": "1",
+      "name": "Mobile Responsive Testing",
+      "startDate": "2024-02-21",
+      "endDate": "2024-02-28",
+      "status": "Todo",
+      "assignee": "David Wilson",
+      "priority": "Medium",
+      "description": "Test and fix responsive design across devices"
+    },
+    {
+      "id": "5",
+      "projectId": "2",
+      "name": "Setup Development Environment",
+      "startDate": "2024-02-01",
+      "endDate": "2024-02-03",
+      "status": "Done",
+      "assignee": "Eva Brown",
+      "priority": "Low",
+      "description": "Configure React Native development environment"
+    },
+    {
+      "id": "6",
+      "projectId": "2",
+      "name": "Design App Wireframes",
+      "startDate": "2024-02-15",
+      "endDate": "2024-02-25",
+      "status": "In Progress",
+      "assignee": "Frank Miller",
+      "priority": "Medium",
+      "description": "Create detailed wireframes for all app screens"
+    },
+    {
+      "id": "7",
+      "projectId": "3",
+      "name": "Setup Product Database",
+      "startDate": "2024-02-10",
+      "endDate": "2024-02-17",
+      "status": "Done",
+      "assignee": "Grace Lee",
+      "priority": "High",
+      "description": "Design and implement product catalog database"
+    },
+    {
+      "id": "8",
+      "projectId": "3",
+      "name": "Payment Gateway Integration",
+      "startDate": "2024-02-18",
+      "endDate": "2024-03-05",
+      "status": "In Progress",
+      "assignee": "Henry Taylor",
+      "priority": "High",
+      "description": "Integrate Stripe payment processing system"
+    },
+    {
+      "id": "9",
+      "projectId": "4",
+      "name": "User Management Module",
+      "startDate": "2023-12-05",
+      "endDate": "2023-12-20",
+      "status": "Done",
+      "assignee": "Ivy Chen",
+      "priority": "Medium",
+      "description": "Build user management and role-based access"
+    },
+    {
+      "id": "10",
+      "projectId": "5",
+      "name": "Data Pipeline Setup",
+      "startDate": "2024-02-20",
+      "endDate": "2024-03-01",
+      "status": "Todo",
+      "assignee": "Jack Anderson",
+      "priority": "High",
+      "description": "Set up data collection and processing pipeline"
+    }
+  ]
+}
