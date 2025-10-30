@@ -34,7 +34,6 @@ export const SimpleGanttChart: React.FC<SimpleGanttChartProps> = ({
     );
   }
 
-  // Calculate date range for the timeline
   const allDates = tasks.flatMap(task => [
     new Date(task.startDate).getTime(),
     new Date(task.endDate).getTime()
@@ -69,7 +68,6 @@ export const SimpleGanttChart: React.FC<SimpleGanttChartProps> = ({
     if (task.status === 'Done') return 100;
     if (task.status === 'Todo') return 0;
     
-    // Calculate progress based on elapsed time
     const start = new Date(task.startDate).getTime();
     const end = new Date(task.endDate).getTime();
     const now = Date.now();
@@ -87,10 +85,9 @@ export const SimpleGanttChart: React.FC<SimpleGanttChartProps> = ({
     });
   };
 
-  // Generate date scale markers
   const generateDateScale = () => {
     const markers = [];
-    const numMarkers = Math.min(totalDays, 8); // Limit number of markers for readability
+    const numMarkers = Math.min(totalDays, 8); 
     
     for (let i = 0; i <= numMarkers; i++) {
       const date = new Date(minDate);
